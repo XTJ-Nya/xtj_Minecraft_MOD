@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "xtj",
+	"version": "${version}",
+	"name": "XTJ",
+	"description": "这是一个小学生自制的MOD",
+	"authors": [
+		"小甜酱~Nya~(3423201363@qq.com mc88880408@163.com tian1119992@gmail.com)"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/xtj/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"icu.tianblog.xtj.XTJ"
+		],
+		"fabric-datagen": [
+			"icu.tianblog.xtj.XTJDataGenerator"
+		],
+		"client": [
+			"icu.tianblog.xtj.XTJClient"
+		]
+	},
+	"mixins": [
+		"xtj.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
